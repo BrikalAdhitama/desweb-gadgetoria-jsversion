@@ -5,6 +5,13 @@ const router = createRouter({
 
   routes: [
     {
+      path: '/test-coding',
+      name: 'test-coding',
+      component: () => import('@/views/testlivecoding.vue'),
+      meta: { layout: 'blank' },
+    },
+
+    {
       path: '/',
       name: 'beranda',
       component: () => import('@/views/HomeView.vue'),
@@ -64,7 +71,6 @@ const router = createRouter({
       component: () => import('@/views/ProfileView.vue'),
     },
   ],
-
 
   scrollBehavior() {
     return { top: 0 }
